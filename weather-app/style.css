@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url(https://images.pexels.com/photos/66997/pexels-photo-66997.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#main {
+  padding: 2rem;
+  text-align: center;
+  width: 50%;
+  color: #fff;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  background-color: rgba(17, 25, 40, 0.75);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.125);
+}
+
+#info {
+  display: none;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-color: #fff;
+  border-width: 0.5px;
+}
+table th {
+  text-align: left;
+}
+
+table th.icon_bx {
+  text-align: center;
+}
+table th,
+td {
+  width: 50%;
+  padding: 1rem;
+}
+
+.show {
+  display: block !important;
+}
+
+table img {
+  filter: drop-shadow(0 0 2px #fff);
+}
